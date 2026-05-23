@@ -17,7 +17,7 @@ import axios from 'axios';
 
 // Create axios instance with default config
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5003';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5004';
 
 const api = axios.create({
   baseURL: `${API_URL}/api`,  // ← uses env variable now

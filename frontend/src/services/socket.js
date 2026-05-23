@@ -12,7 +12,7 @@ import { io } from 'socket.io-client';
 //
 // Singleton pattern: create once, reuse everywhere
 // ─────────────────────────────────────────────
-const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5003';
+const SOCKET_URL = import.meta.env.VITE_SOCKET_URL || 'http://localhost:5004';
 let socket = null;
 
 // Call this ONCE when user logs in
